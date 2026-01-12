@@ -1,1 +1,15 @@
-<h1>Hello World</h1>
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+            <input 
+            class="form-control" 
+            [value]="name()"
+            (input)="name.set($event.target.value)"
+            placeholder="Name" />
+        </div>
+    </div>
+    <br/>
+    <button class="btn btn-success" (click)="submitForm()">
+            Save User
+        </button>
+</div>
