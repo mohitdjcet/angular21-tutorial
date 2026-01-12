@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 @Component({
   selector: 'app-root',
   imports: [],
@@ -6,5 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
+ name = signal("MD");
 
+ submitForm(){
+    alert(`User ${this.name()} saved!`);
+ }
 }

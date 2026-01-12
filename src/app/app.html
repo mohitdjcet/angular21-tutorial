@@ -1,1 +1,14 @@
-<h1>Hello World</h1>
+<div class="grid place-items-center h-screen bg-gray-100">
+    <input
+  class="border p-2 rounded w-full mb-2"
+  [value]="name()"
+  (input)="name.set($event.target.value)"
+/>
+
+<button
+  class="bg-blue-500 text-white p-2 rounded"
+  (click)="submitForm()"
+>
+    Submit
+</button>
+</div>
