@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component,signal } from '@angular/core';
 @Component({
   selector: 'app-root',
   imports: [],
@@ -6,5 +6,14 @@ import { Component } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
+ selectedColor = signal('#3498db');
 
+ onColorChange(newColor: string) {
+  this.selectedColor.set(newColor);
+ }
+
+ copyColor(){
+   navigator.clipboard.writeText(this.selectedColor());
+   alert('Color Copied: ' + this.selectedColor());
+ }
 }
