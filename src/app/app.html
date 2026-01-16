@@ -1,1 +1,22 @@
-<h1>Hello World</h1>
+<div class="container">
+    <h2>⭐ Our Reviews</h2>
+
+    @if(loading()){
+        <p class="loading">Loading Review...</p>
+    } @else {
+        @if(currentReview){
+            <div class="card">
+                <img [src]="currentReview.image" alt="user" />
+                <h3>{{currentReview.name}}</h3>
+                <p class="job">{{currentReview.job}}</p>
+                <p class="text">"{{ currentReview.text}}"</p>
+
+                <div class="buttons">
+                    <button (click)="previousReview()">Previous</button>
+                    <button (click)="nextReview()">Next</button>
+                </div>
+                <button class="random-btn" (click)="randomReview()">Surprise Me</button>
+            </div>
+        }
+    }
+</div>
