@@ -1,3 +1,5 @@
+> **Mohit Decodes Resources:** [Angular 21 End-to-End Handbook (265 Pages, ₹59 / $1)](https://mohitdecodes.in/ebooks/angular-video-complete-notes-by-mohitdecodes) • [All 2027 E-Books](https://mohitdecodes.in/ebooks) • [Live ₹199/mo Cohort](https://mohitdecodes.in/premium-course) • [YouTube](https://www.youtube.com/@MohitDecodes)
+
 # AngularTutorial
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
